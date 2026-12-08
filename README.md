@@ -2,7 +2,7 @@
 
 [![make.fun](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 [![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Rezzrizz25/makefun-office-one-liner-open/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/Rezzrizz25/makefun-office-one-liner-open/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
 Entry for [The Office One-Liner Open](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f) on [make.fun](https://make.fun/r/v4m1pbv2) — one short joke about office life, judged pairwise on subject and craft.
 
